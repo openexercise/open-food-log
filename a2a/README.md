@@ -2,8 +2,8 @@
 
 `agent-card.json` is the agent card of an Open Food Log nutrition agent over
 [A2A](https://a2a-protocol.org) (the Agent2Agent protocol), exactly as the reference agent
-(Lifterclub) serves it at `/.well-known/agent-card.json`: its skills, how to authenticate, and which
-skills are the profile's core. It is generated from that agent (`make a2a-profile` in Lifterclub),
+(Health by Mighty) serves it at `/.well-known/agent-card.json`: its skills, how to authenticate, and which
+skills are the profile's core. It is generated from that agent (`make a2a-profile` in its repository),
 and a test fails when the two differ. It sits beside the [MCP tool profile](../mcp/README.md): MCP is
 for an assistant using the food log as tools; A2A is for another agent handing food-log work to
 this one as tasks.

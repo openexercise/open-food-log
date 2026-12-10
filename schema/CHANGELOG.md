@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- The reference server and agent's own text names them Health by Mighty instead of Lifterclub: the MCP
+  profile's `extension_instructions`, and the A2A agent card's name, provider and Lifterclub-profile skill
+  descriptions (the provider is now Mighty), with both profiles' READMEs. The core tools, skills and
+  schemas are unchanged.
+
 ## v0.4 draft, 2026-11-21
 
 Thirty-three more nutrient keys, 52 to 85, for what food composition tables report beyond a label.
