@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The API core's header and description name the reference implementation Health by Mighty instead of
+  Lifterclub. Its routes and schemas are unchanged.
+
 - The reference server and agent's own text names them Health by Mighty instead of Lifterclub: the MCP
   profile's `extension_instructions`, and the A2A agent card's name, provider and Lifterclub-profile skill
   descriptions (the provider is now Mighty), with both profiles' READMEs. The core tools, skills and
