@@ -1,0 +1,58 @@
+{
+  "description": "Worked cases for diet_flags worked out from the foods of a recipe's lines or a meal's items (section 5). items holds each food's diet_flags; want is what the whole carries. A flag is kept only when every item carries it, is declared only when every one declares it, and gluten_free, dairy_free, halal and kosher are kept only when every one declares them.",
+  "ofl_version": "0.6",
+  "vectors": [
+    {
+      "name": "every item carries the flag",
+      "items": [
+        [{ "flag": "keto", "basis": "declared" }, { "flag": "carnivore", "basis": "declared" }],
+        [{ "flag": "keto", "basis": "declared" }]
+      ],
+      "want": [{ "flag": "keto", "basis": "declared" }]
+    },
+    {
+      "name": "one inferred makes the whole inferred",
+      "items": [
+        [{ "flag": "paleo", "basis": "declared" }],
+        [{ "flag": "paleo", "basis": "inferred" }]
+      ],
+      "want": [{ "flag": "paleo", "basis": "inferred" }]
+    },
+    {
+      "name": "an item with no flags leaves everything unknown",
+      "items": [
+        [{ "flag": "vegan", "basis": "declared" }],
+        []
+      ],
+      "want": []
+    },
+    {
+      "name": "no items, nothing known",
+      "items": [],
+      "want": []
+    },
+    {
+      "name": "a safety flag is kept when every item declares it",
+      "items": [
+        [{ "flag": "gluten_free", "basis": "declared", "certified_by": "GFCO" }],
+        [{ "flag": "gluten_free", "basis": "declared" }]
+      ],
+      "want": [{ "flag": "gluten_free", "basis": "declared" }]
+    },
+    {
+      "name": "a safety flag is dropped when any item only infers it",
+      "items": [
+        [{ "flag": "gluten_free", "basis": "declared" }, { "flag": "vegan", "basis": "declared" }],
+        [{ "flag": "gluten_free", "basis": "inferred" }, { "flag": "vegan", "basis": "inferred" }]
+      ],
+      "want": [{ "flag": "vegan", "basis": "inferred" }]
+    },
+    {
+      "name": "one item is the whole",
+      "items": [
+        [{ "flag": "carnivore", "basis": "inferred" }, { "flag": "keto", "basis": "inferred" }]
+      ],
+      "want": [{ "flag": "carnivore", "basis": "inferred" }, { "flag": "keto", "basis": "inferred" }]
+    }
+  ]
+}

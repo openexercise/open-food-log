@@ -1,6 +1,6 @@
 # Open Food Log v0
 
-**Status: v0.5 draft, 2026-12-10** (v0.4 2026-11-21, v0.3 2026-11-17, v0.2 2026-11-13, v0.1 2026-11-12, first draft 2026-11-09). Anything may change until v1; section 13 says how. The key words MUST, SHOULD and MAY are
+**Status: v0.6 draft, 2026-12-11** (v0.5 2026-12-10, v0.4 2026-11-21, v0.3 2026-11-17, v0.2 2026-11-13, v0.1 2026-11-12, first draft 2026-11-09). Anything may change until v1; section 13 says how. The key words MUST, SHOULD and MAY are
 used as in RFC 2119. Its home is [openfoodlog.org](https://openfoodlog.org).
 
 The Open Food Log (OFL) describes what a person ate so any app or assistant can record it, read it
@@ -185,15 +185,28 @@ skimmed are different foods.
   the person", with `retrieved_at`). The barcode comes from a scan or the person, never from the
   photo.
 - **Attributes** describe the food, and each says its `basis`: `declared` (by the label, the maker,
-  or a database that measured it) or `inferred` (worked out from the name or ingredients, or guessed
-  by a model). A reader MUST NOT present an inferred attribute as a declaration.
+  a database that measured it, or the person whose own food it is) or `inferred` (worked out from
+  the name, the ingredients or the foods it is made of, or guessed by a model). A reader MUST NOT
+  present an inferred attribute as a declaration.
   - `category`: a `name`, with its `code` and `scheme` (`fdc`, `gpc`, `off` or a producer's own).
   - `allergens`: each of the EU's 14 and the US's 9 (`gluten`, `wheat`, `crustaceans`, `molluscs`,
     `eggs`, `fish`, `peanuts`, `soybeans`, `milk`, `tree_nuts`, `celery`, `mustard`, `sesame`,
     `sulphites`, `lupin`), with `presence` `contains` or `may_contain`. **An allergen not listed is
     unknown**: OFL can't say a food is free of one, because a missing statement is not a safe one.
-  - `diet_flags`: `vegan`, `vegetarian`, `gluten_free`, `dairy_free`, `halal`, `kosher`, `organic`, or
-    a producer's `x-<vendor>-` flag, optionally `certified_by`. A flag not listed is unknown.
+  - `diet_flags`: `vegan`, `vegetarian`, `pescatarian`, `gluten_free`, `dairy_free`, `halal`,
+    `kosher`, `organic`, `paleo`, `keto`, `carnivore`, `low_carb`, `low_fodmap` (the last six and
+    `pescatarian` since v0.6), or a producer's `x-<vendor>-` flag, optionally `certified_by`. **A
+    flag not listed is unknown**, never a statement that the food doesn't suit the diet. `keto` and
+    `low_carb` say the food suits the diet as whoever tagged it reads the diet; they are not a
+    daily limit, which is a target (section 9).
+  - A recipe and a saved meal MAY carry `diet_flags` too (v0.6): `declared` when their owner says
+    so, `inferred` when worked out from what they hold. A producer MAY list worked-out `diet_flags`
+    on a meal; a writer's are ignored. Worked out means this and nothing looser: a flag is listed
+    only when the food of every line or item carries it, and it is `declared` only when every one
+    of them declares it. One item with no food, or a food without the flag, leaves it unknown. A
+    producer SHOULD NOT work out `gluten_free`, `dairy_free`, `halal` or `kosher` from anything
+    but declarations: people rely on them for an allergy or a rule they keep. The
+    [diet vectors](diet-vectors.json) are worked cases.
   - `ingredients_text`: the ingredients as printed, with their `locale`.
   - `glycemic_index` (against glucose unless `reference` is `white_bread`) and `glycemic_load` for a
     stated weight, each with its `source`.
@@ -393,7 +406,7 @@ both by volume; `water_g` in foods maps to neither.
 
 ## 13. Versions and extensions
 
-- `ofl_version` names the version a document was written to, as `MAJOR.MINOR` (`"0.5"`). A document
+- `ofl_version` names the version a document was written to, as `MAJOR.MINOR` (`"0.6"`). A document
   without one is `0.0`, the first draft. The schemas' `$id`s stay `…/schema/v0/` for every 0.x.
 - **A minor version only adds**: new optional members, nutrient keys, enum values and documents. It
   never removes or renames a member, never changes a unit or what a value means, and never makes an

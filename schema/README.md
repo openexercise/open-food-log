@@ -16,6 +16,7 @@ directory stays the source of truth until v1.
 | [`v0/food.json`](v0/food.json), [`v0/meal.json`](v0/meal.json), [`v0/recipe.json`](v0/recipe.json), [`v0/saved-meal.json`](v0/saved-meal.json) (v0.2), [`v0/targets.json`](v0/targets.json), [`v0/log.json`](v0/log.json) | JSON Schemas (draft 2020-12) |
 | [`v0/nutrients.json`](v0/nutrients.json) | 85 nutrient keys, mapped to INFOODS, FoodData Central, Health Connect and HealthKit |
 | [`v0/amount-vectors.json`](v0/amount-vectors.json), [`v0/recipe-vectors.json`](v0/recipe-vectors.json), [`v0/target-vectors.json`](v0/target-vectors.json), [`v0/label-vectors.json`](v0/label-vectors.json) | Cases every implementation must agree on: amounts to grams to nutrients, recipes, targets met or not, and a package's label to its food |
+| [`v0/diet-vectors.json`](v0/diet-vectors.json) | Cases for the diets a recipe or a meal carries from its foods (v0.6) |
 | [`examples`](../examples) | Foods (generic, packaged with a label, a supplement), meals, a recipe, a saved meal, targets and a log |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed |
 

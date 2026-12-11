@@ -30,6 +30,12 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 
 ## Unreleased
 
+- **Changed: OFL v0.6** (`schema/`, published from Lifterclub; `schema/CHANGELOG.md` has the detail).
+  `diet_flags` gains `paleo`, `keto`, `carnivore`, `pescatarian`, `low_carb` and `low_fodmap`; a recipe
+  and a saved meal may state `diet_flags`, and a meal may carry ones its producer worked out from its
+  items (a flag every item's food carries), with worked cases in `schema/v0/diet-vectors.json`. The MCP
+  profile's `create_food`, `save_recipe` and `save_meal` take `diet_flags`, and `search_foods` takes
+  `diets`. Additive.
 - **Changed: OFL v0.5** (`schema/`, published from Lifterclub; `schema/CHANGELOG.md` has the detail).
   `source.kind` gains `a2a` (an agent over A2A) and `device` (a watch or scale on its own), the same
   `source` as an Open Workout Schema 0.3 workout's. Additive.
