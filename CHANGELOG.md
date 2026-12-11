@@ -30,6 +30,9 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 
 ## Unreleased
 
+- **Changed: the MCP profile** (`mcp/tools.json`, published from Lifterclub). An item's `amount` in
+  `log_meal`, `update_meal` and the saved-meal and recipe tools takes `estimated: true` for a rough amount
+  the person gave ("a splash"), which the server records as an `estimates` pointer. Additive.
 - **Changed: OFL v0.6** (`schema/`, published from Lifterclub; `schema/CHANGELOG.md` has the detail).
   `diet_flags` gains `paleo`, `keto`, `carnivore`, `pescatarian`, `low_carb` and `low_fodmap`; a recipe
   and a saved meal may state `diet_flags`, and a meal may carry ones its producer worked out from its
