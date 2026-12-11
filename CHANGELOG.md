@@ -22,14 +22,28 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 - **A place for reviews** that the generator merges in (aliases have one now:
   `sources/curated-aliases.jsonl`).
 - **69 liquids have no density** (`catalogue/REPORT.md`).
-- **Nutrients with no CC0 source in hand:** polyols, chromium and chloride, and no allergens, diet
-  flags or glycemic values (`catalogue/REPORT.md`, v0.6.0). Added sugars are on survey foods only:
+- **Nutrients with no CC0 source in hand:** polyols, chromium and chloride, and no allergens or
+  glycemic values (`catalogue/REPORT.md`, v0.6.0).
+- **Diet flags** are worked out for reference foods only, cautiously (v0.16.0): survey foods and
+  branded foods have none, and nobody has reviewed the tags beyond `sources/diet-checks.jsonl`. Added sugars are on survey foods only:
   SR Legacy and Foundation Foods records have none.
 - **v1:** freezes when the first application outside Lifterclub writes the format in production
   ([README.md](README.md)).
 
 ## Unreleased
 
+## v0.16.0 — 2026-12-11
+
+Diet flags on the catalogue's reference foods, worked out by rule and marked inferred; and Open Food
+Log v0.5 and v0.6 (who wrote it; more diets, and diets on recipes and meals).
+
+- **Added: diet flags on the catalogue's reference foods.** 4,527 of the 7,032 SR Legacy and Foundation Foods records
+  carry `diet_flags` (`vegan`, `vegetarian`, `pescatarian`, `paleo`, `keto`, `carnivore`, `low_carb`), every one
+  `inferred`, worked out from the food's category, name and net carbohydrate by `sources/diet-rules.json` and applied
+  by `ofl catalogue` and `ofl catalogue refresh`. Survey foods take none. `gluten_free`, `dairy_free`, `halal`, `kosher`,
+  `organic` and `low_fodmap` are never worked out. `sources/diet-checks.jsonl` holds hand-labelled foods the rules
+  must agree with, and `catalogue/README.md` says how each diet is read. This reverses the catalogue's earlier rule
+  that diet flags were left out as guesswork: they are now given, cautiously, and marked as worked out.
 - **Changed: the MCP profile** (`mcp/tools.json`, published from Lifterclub). An item's `amount` in
   `log_meal`, `update_meal` and the saved-meal and recipe tools takes `estimated: true` for a rough amount
   the person gave ("a splash"), which the server records as an `estimates` pointer. Additive.
