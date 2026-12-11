@@ -89,7 +89,7 @@
       "required": ["kind"],
       "additionalProperties": false,
       "properties": {
-        "kind": { "enum": ["app", "mcp", "api", "import"] },
+        "kind": { "enum": ["app", "mcp", "api", "import", "a2a", "device"], "description": "How it was written: in the server's own app, by an assistant over MCP or an agent over A2A, by another app through the API, imported from a file, or by a device (a watch, a scale) on its own. a2a and device since 0.5 and OWS 0.3." },
         "client": {
           "type": "string",
           "description": "The client or app, e.g. claude, myfitnesspal, cronometer."
