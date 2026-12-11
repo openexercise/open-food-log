@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+- **v0.5: who wrote it.** `source.kind` gains `a2a` (an agent over A2A) and `device` (a watch or scale
+  writing on its own), as an Open Workout Schema workout's `source` does (OWS 0.3): the two standards'
+  `source` is the same definition. Additive.
+
+- The API core carries the published schemas instead of its own copies, which had drifted (`date` required
+  where `meal.json` takes `eaten_at` or `date`, `Food.kind` missing `restaurant` and `supplement`, no `x-`
+  members, no `media`, `previous_ids` or `replaced_by`). Meal, MealItem, Food, FoodNutrients, FoodAmount,
+  FoodLabel, AttributeBasis, Recipe, SavedMeal, Targets, Target and OFLExport are now `meal.json`,
+  `food.json`, `recipe.json`, `saved-meal.json`, `targets.json` and `log.json` as published, copied in
+  so the core stays one file, with the fields a server always returns added to `required`; what else those
+  files define is named `OFL<File><Def>` (`OFLMealSource`, `OFLFoodPortion`). IDs drop `format: uuid`,
+  since the schemas call them opaque. Responses are unchanged; a generated client sees the new members.
+
+- SPEC section 13 says the schemas validate producers: a reader MUST NOT reject a document for a member,
+  nutrient key or enum value it doesn't know, nor validate a later version's document against its own
+  schemas, and it keeps `estimates` pointers at members it doesn't know. Clarifies the reader rule; no
+  schema changes.
+- The API core's meal write takes any JSON pointer in `estimates` (it took only `/items/{index}/amount`,
+  `grams` or `nutrients`), keeps it and reads it back, as `meal.json` allows. Loosens an input; additive.
+
 - The API core's header and description name the reference implementation Health by Mighty instead of
   Lifterclub. Its routes and schemas are unchanged.
 

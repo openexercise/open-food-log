@@ -30,6 +30,15 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 
 ## Unreleased
 
+- **Changed: OFL v0.5** (`schema/`, published from Lifterclub; `schema/CHANGELOG.md` has the detail).
+  `source.kind` gains `a2a` (an agent over A2A) and `device` (a watch or scale on its own), the same
+  `source` as an Open Workout Schema 0.3 workout's. Additive.
+- **Changed:** SPEC section 13 says the schemas validate producers and a reader never rejects a member,
+  nutrient key or enum value it doesn't know.
+- **Changed:** `api/core.yaml` carries the published schemas instead of its own drifted copies (Meal, Food,
+  FoodNutrients and the rest keep their names; other definitions are `OFL<File><Def>`); IDs drop
+  `format: uuid`, and a meal write's `estimates` take any JSON pointer.
+
 - **Changed:** The Pages deploy uses `actions/upload-pages-artifact` v4.0.0 (was v3.0.1). v3 calls
   `actions/upload-artifact@v4` by tag inside itself, which the organization's SHA-pinning policy can
   refuse; v4 pins it by SHA. The site is unchanged: v4 leaves dotfiles out, and the site has none.

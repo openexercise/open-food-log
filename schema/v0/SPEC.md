@@ -1,6 +1,6 @@
 # Open Food Log v0
 
-**Status: v0.4 draft, 2026-11-21** (v0.3 2026-11-17, v0.2 2026-11-13, v0.1 2026-11-12, first draft 2026-11-09). Anything may change until v1; section 13 says how. The key words MUST, SHOULD and MAY are
+**Status: v0.5 draft, 2026-12-10** (v0.4 2026-11-21, v0.3 2026-11-17, v0.2 2026-11-13, v0.1 2026-11-12, first draft 2026-11-09). Anything may change until v1; section 13 says how. The key words MUST, SHOULD and MAY are
 used as in RFC 2119. Its home is [openfoodlog.org](https://openfoodlog.org).
 
 The Open Food Log (OFL) describes what a person ate so any app or assistant can record it, read it
@@ -393,14 +393,20 @@ both by volume; `water_g` in foods maps to neither.
 
 ## 13. Versions and extensions
 
-- `ofl_version` names the version a document was written to, as `MAJOR.MINOR` (`"0.4"`). A document
+- `ofl_version` names the version a document was written to, as `MAJOR.MINOR` (`"0.5"`). A document
   without one is `0.0`, the first draft. The schemas' `$id`s stay `…/schema/v0/` for every 0.x.
 - **A minor version only adds**: new optional members, nutrient keys, enum values and documents. It
   never removes or renames a member, never changes a unit or what a value means, and never makes an
   optional member required. A document valid under 0.n stays valid under 0.n+1.
+- **The schemas validate producers**: a document claiming a version must be valid against that
+  version's schemas. A reader MUST NOT reject a document for a member, nutrient key or enum value it
+  doesn't know, so it doesn't validate a document written to a later version than its own against
+  its own (closed) schemas.
 - **A reader meeting something newer** keeps the document: it ignores members it doesn't know, and
   treats an enum value it doesn't know as unknown (an amount unit it can't use means the item can't
-  be weighed, not that the item is invalid). It MUST NOT drop an item it can't fully read.
+  be weighed, not that the item is invalid; a nutrient key it doesn't know is left out of its totals).
+  It MUST NOT drop an item it can't fully read. A JSON pointer in `estimates` is kept even when it
+  points at a member the reader doesn't know.
 - **Until v1**, a change that breaks this (rare, and only to fix a mistake) is named as breaking in
   the changelog. v1 freezes when the first outside app writes OFL in production; after that, breaking
   changes need a new major version and new schema `$id`s.
