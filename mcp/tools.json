@@ -533,6 +533,10 @@
                   "additionalProperties": false,
                   "description": "how much, only when the user said; leave out to assume the food's default portion",
                   "properties": {
+                    "estimated": {
+                      "description": "true when the user's amount was rough (a splash, a handful, about a cup) and you chose the number: it's marked as an estimate",
+                      "type": "boolean"
+                    },
                     "portion": {
                       "description": "with unit portion: the food's portion ID, from search_foods (e.g. 1-cup, medium)",
                       "type": "string"
@@ -825,6 +829,10 @@
                   "additionalProperties": false,
                   "description": "how much, only when the user said; leave out to assume the food's default portion",
                   "properties": {
+                    "estimated": {
+                      "description": "true when the user's amount was rough (a splash, a handful, about a cup) and you chose the number: it's marked as an estimate",
+                      "type": "boolean"
+                    },
                     "portion": {
                       "description": "with unit portion: the food's portion ID, from search_foods (e.g. 1-cup, medium)",
                       "type": "string"
@@ -941,6 +949,10 @@
                   "additionalProperties": false,
                   "description": "how much, only when the user said; leave out to assume the food's default portion",
                   "properties": {
+                    "estimated": {
+                      "description": "true when the user's amount was rough (a splash, a handful, about a cup) and you chose the number: it's marked as an estimate",
+                      "type": "boolean"
+                    },
                     "portion": {
                       "description": "with unit portion: the food's portion ID, from search_foods (e.g. 1-cup, medium)",
                       "type": "string"
@@ -1390,6 +1402,10 @@
                   "additionalProperties": false,
                   "description": "how much, only when the user said; leave out to assume the food's default portion",
                   "properties": {
+                    "estimated": {
+                      "description": "true when the user's amount was rough (a splash, a handful, about a cup) and you chose the number: it's marked as an estimate",
+                      "type": "boolean"
+                    },
                     "portion": {
                       "description": "with unit portion: the food's portion ID, from search_foods (e.g. 1-cup, medium)",
                       "type": "string"
@@ -1444,6 +1460,10 @@
             "additionalProperties": false,
             "description": "item: how much, as the user said",
             "properties": {
+              "estimated": {
+                "description": "true when the user's amount was rough (a splash, a handful, about a cup) and you chose the number: it's marked as an estimate",
+                "type": "boolean"
+              },
               "portion": {
                 "description": "with unit portion: the food's portion ID, from search_foods (e.g. 1-cup, medium)",
                 "type": "string"

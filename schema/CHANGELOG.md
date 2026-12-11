@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **MCP profile: a rough amount can be marked.** `log_meal`, `update_meal` (an item's `amount`, and
+  `add_items`) and the saved-meal and recipe tools' items take `amount.estimated: true` when the person gave
+  the amount roughly ("a splash", "about a cup") and the assistant chose the number; the server marks it as
+  an `estimates` pointer, as `meal.json` does. Leaving the amount out still assumes the default portion.
+  Additive: an optional input member.
+
 - **v0.6: more diets, and diets on recipes and meals.** `diet_flags` gains `paleo`, `keto`,
   `carnivore`, `pescatarian`, `low_carb` and `low_fodmap`. A recipe and a saved meal may state
   `diet_flags`, and a meal may carry ones its producer worked out from its items: a flag every
