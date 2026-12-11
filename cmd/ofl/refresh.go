@@ -70,12 +70,17 @@ func refreshCatalogue(root string) (foods, report []byte, err error) {
 		return nil, nil, err
 	}
 	sugars := addSugars(all, codes, fped)
+	diets, err := readDietRules(root)
+	if err != nil {
+		return nil, nil, err
+	}
 	var buf bytes.Buffer
 	var n aliasCounts
 	withAliases := 0
 	noPortions := map[string]int{} // by the source a record's numbers come from
 	for _, food := range all {
 		dropPlaceholderPortions(food)
+		applyDietRules(food, diets)
 		if len(food.Portions) == 0 && len(food.Provenance.Sources) > 0 {
 			noPortions[food.Provenance.Sources[0].Name]++
 		}

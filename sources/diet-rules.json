@@ -1,0 +1,589 @@
+{
+  "note": "Rules that tag the catalogue's reference foods (SR Legacy and Foundation Foods, never survey foods) with diet_flags, every one inferred (catalogue/README.md, Diet flags). A food takes a diet when one of the diet's rules holds: its FoodData Central category is one the rule lists (by name, or by a group below), its name starts as name_starts says where given, its name holds none of the rule's excluded words or phrases, and its net carbohydrate per 100 g (carbohydrate_available_g, else carbohydrate_g) is known and at most max_net_carbs_g where given. Words are whole words of the lower-cased name, read after neutral_phrases, plant_phrases and the rule's keep_phrases are taken out; exclude names word lists under words, exclude_words adds more, allow_words takes some back. same_as takes another diet's rules (all but the one numbered except_rule, from 0). gluten_free, dairy_free, halal, kosher, organic and low_fodmap are never worked out: the build refuses a rule for one.",
+  "version": 1,
+  "never": [
+    "gluten_free",
+    "dairy_free",
+    "halal",
+    "kosher",
+    "organic",
+    "low_fodmap"
+  ],
+  "neutral_phrases": [
+    "without salt added",
+    "without added salt",
+    "without salt",
+    "no salt added",
+    "salt not added",
+    "without added sugar",
+    "without sugar",
+    "no sugar added",
+    "without skin",
+    "without bone",
+    "unsalted",
+    "salad or cooking",
+    "salad and cooking"
+  ],
+  "plant_phrases": [
+    "peanut butter",
+    "almond butter",
+    "cashew butter",
+    "sesame butter",
+    "sunflower seed butter",
+    "cocoa butter",
+    "apple butter",
+    "coconut milk",
+    "coconut cream",
+    "almond milk",
+    "soy milk",
+    "rice milk",
+    "oat milk",
+    "cream of tartar",
+    "butter beans",
+    "butterbur",
+    "milk thistle",
+    "hearts of palm",
+    "egg plant",
+    "grated meat"
+  ],
+  "groups": {
+    "meat": [
+      "Beef Products",
+      "Pork Products",
+      "Lamb, Veal, and Game Products",
+      "Poultry Products"
+    ],
+    "fish": [
+      "Finfish and Shellfish Products"
+    ],
+    "dairy_egg": [
+      "Dairy and Egg Products"
+    ],
+    "plants": [
+      "Fruits and Fruit Juices",
+      "Vegetables and Vegetable Products",
+      "Nut and Seed Products",
+      "Legumes and Legume Products",
+      "Cereal Grains and Pasta",
+      "Spices and Herbs"
+    ],
+    "whole": [
+      "Beef Products",
+      "Pork Products",
+      "Lamb, Veal, and Game Products",
+      "Poultry Products",
+      "Finfish and Shellfish Products",
+      "Dairy and Egg Products",
+      "Fats and Oils",
+      "Vegetables and Vegetable Products",
+      "Nut and Seed Products",
+      "Fruits and Fruit Juices"
+    ]
+  },
+  "words": {
+    "animal": [
+      "beef",
+      "pork",
+      "ham",
+      "bacon",
+      "chicken",
+      "turkey",
+      "meat",
+      "lard",
+      "tallow",
+      "suet",
+      "fish",
+      "anchovy",
+      "anchovies",
+      "shrimp",
+      "clam",
+      "clams",
+      "oyster",
+      "egg",
+      "eggs",
+      "milk",
+      "cheese",
+      "butter",
+      "buttermilk",
+      "cream",
+      "whey",
+      "casein",
+      "yogurt",
+      "honey",
+      "gelatin",
+      "frankfurters",
+      "franks",
+      "sausage",
+      "sausages",
+      "broth",
+      "bouillon"
+    ],
+    "made_up": [
+      "meatless",
+      "vegetarian",
+      "vegan",
+      "imitation",
+      "formulated",
+      "analog",
+      "substitute",
+      "burger",
+      "burgers",
+      "loaf",
+      "patties",
+      "patty",
+      "nuggets",
+      "stew",
+      "chili",
+      "soup",
+      "pizza",
+      "sandwich",
+      "spread",
+      "dish",
+      "pie",
+      "casserole",
+      "salad",
+      "dressing",
+      "stuffed",
+      "stuffing",
+      "breaded",
+      "batter",
+      "battered",
+      "refrigerated",
+      "mix",
+      "dessert",
+      "pudding",
+      "restaurant",
+      "noodles",
+      "home",
+      "recipe",
+      "pancakes",
+      "souffle",
+      "coleslaw",
+      "french",
+      "refried",
+      "supplement",
+      "human",
+      "relish",
+      "pickle",
+      "pickles",
+      "croquettes",
+      "fritters",
+      "au",
+      "gratin",
+      "scalloped",
+      "cake",
+      "cakes",
+      "bar",
+      "bars",
+      "cookie",
+      "cookies",
+      "bread",
+      "roll",
+      "rolls",
+      "dumpling",
+      "dumplings",
+      "tempura",
+      "sushi",
+      "curry",
+      "pilaf",
+      "stroganoff",
+      "lasagna",
+      "ravioli",
+      "tortellini",
+      "seasoned",
+      "omega"
+    ],
+    "sweet": [
+      "sugar",
+      "sweetened",
+      "syrup",
+      "candied",
+      "glazed",
+      "honey",
+      "chocolate",
+      "nectar",
+      "paste",
+      "molasses",
+      "sugared"
+    ],
+    "dressed": [
+      "breaded",
+      "breading",
+      "batter",
+      "battered",
+      "flour",
+      "glazed",
+      "honey",
+      "sugar",
+      "bbq",
+      "barbecue",
+      "sauce",
+      "gravy",
+      "stuffed",
+      "stuffing",
+      "cured",
+      "solution",
+      "oil",
+      "pickled",
+      "teriyaki",
+      "marinated",
+      "seasoned",
+      "substitute",
+      "imitation",
+      "canned",
+      "smoked",
+      "corned",
+      "dried",
+      "jerky",
+      "breakfast",
+      "patties",
+      "nuggets",
+      "sticks",
+      "roll",
+      "luncheon",
+      "loaf",
+      "enhanced",
+      "flavored",
+      "broth",
+      "fried",
+      "salad",
+      "gefiltefish",
+      "surimi",
+      "cake",
+      "cakes",
+      "basted",
+      "pre",
+      "stew",
+      "soup",
+      "chowder",
+      "croquettes",
+      "burgundy",
+      "sandwich",
+      "frankfurter",
+      "sausage",
+      "bologna",
+      "salami",
+      "pastrami",
+      "ham",
+      "bacon",
+      "prosciutto",
+      "pate",
+      "spread",
+      "deviled",
+      "potted",
+      "meatballs",
+      "meatloaf",
+      "kabob",
+      "kabobs",
+      "fajita",
+      "taco",
+      "parmigiana",
+      "cordon",
+      "kiev",
+      "tetrazzini",
+      "pie",
+      "sugared",
+      "additives"
+    ]
+  },
+  "diets": {
+    "vegan": [
+      {
+        "groups": [
+          "plants"
+        ],
+        "exclude": [
+          "animal",
+          "made_up"
+        ],
+        "exclude_phrases": [
+          "beans, baked",
+          "baked beans"
+        ]
+      },
+      {
+        "categories": [
+          "Fats and Oils"
+        ],
+        "name_starts": [
+          "oil,"
+        ],
+        "exclude": [
+          "animal",
+          "made_up"
+        ],
+        "exclude_words": [
+          "cod",
+          "herring",
+          "menhaden",
+          "salmon",
+          "sardine",
+          "liver",
+          "mutton",
+          "ucuhuba"
+        ]
+      }
+    ],
+    "vegetarian": [
+      {
+        "same_as": "vegan"
+      },
+      {
+        "groups": [
+          "dairy_egg"
+        ],
+        "exclude": [
+          "made_up"
+        ],
+        "exclude_words": [
+          "cheese",
+          "yogurt",
+          "gelatin",
+          "whey",
+          "meat",
+          "bacon",
+          "ham",
+          "beef",
+          "pork",
+          "chicken",
+          "fish",
+          "eggnog",
+          "ice",
+          "topping",
+          "beverage",
+          "shakes",
+          "shake",
+          "substitutes",
+          "filled"
+        ]
+      }
+    ],
+    "pescatarian": [
+      {
+        "same_as": "vegetarian"
+      },
+      {
+        "groups": [
+          "fish"
+        ],
+        "exclude_words": [
+          "bacon",
+          "pork",
+          "ham",
+          "beef",
+          "chicken",
+          "turkey",
+          "lard",
+          "imitation"
+        ]
+      }
+    ],
+    "carnivore": [
+      {
+        "groups": [
+          "meat",
+          "fish"
+        ],
+        "exclude": [
+          "dressed"
+        ]
+      },
+      {
+        "categories": [
+          "Dairy and Egg Products"
+        ],
+        "name_starts": [
+          "egg,"
+        ],
+        "exclude": [
+          "dressed"
+        ],
+        "exclude_words": [
+          "mix",
+          "omelet",
+          "scrambled",
+          "margarine",
+          "butter",
+          "milk",
+          "cheese"
+        ]
+      },
+      {
+        "categories": [
+          "Fats and Oils"
+        ],
+        "name_starts": [
+          "lard",
+          "fat, beef tallow",
+          "fat, chicken",
+          "fat, duck",
+          "fat, goose",
+          "fat, turkey",
+          "fat, mutton tallow"
+        ]
+      }
+    ],
+    "paleo": [
+      {
+        "same_as": "carnivore",
+        "except_rule": 2
+      },
+      {
+        "categories": [
+          "Vegetables and Vegetable Products"
+        ],
+        "exclude": [
+          "animal",
+          "made_up",
+          "sweet",
+          "dressed"
+        ],
+        "exclude_words": [
+          "potato",
+          "potatoes",
+          "corn",
+          "hominy",
+          "succotash",
+          "mixed",
+          "peas",
+          "pea",
+          "beans",
+          "bean",
+          "soybeans",
+          "soybean",
+          "soy",
+          "edamame",
+          "lentils",
+          "cowpeas",
+          "chickpeas",
+          "pigeonpeas",
+          "hyacinth",
+          "yardlong",
+          "mung",
+          "mungo",
+          "fava",
+          "broadbeans",
+          "lupins",
+          "catjang",
+          "winged",
+          "juice",
+          "margarine",
+          "creamed",
+          "catsup",
+          "ketchup",
+          "frozen",
+          "dehydrated",
+          "flakes",
+          "chips",
+          "puffs",
+          "sprouted",
+          "sprouts",
+          "powder",
+          "sticks",
+          "stewed"
+        ],
+        "keep_phrases": [
+          "sweet potato",
+          "sweet potatoes"
+        ],
+        "allow_words": [
+          "canned",
+          "dried"
+        ]
+      },
+      {
+        "categories": [
+          "Fruits and Fruit Juices"
+        ],
+        "exclude": [
+          "animal",
+          "made_up",
+          "sweet"
+        ],
+        "exclude_words": [
+          "juice",
+          "drink",
+          "cocktail",
+          "concentrate",
+          "filling",
+          "sauce",
+          "applesauce",
+          "pack",
+          "canned",
+          "pickled",
+          "oil",
+          "maraschino",
+          "flour",
+          "powder",
+          "leather",
+          "punch",
+          "bottled"
+        ]
+      },
+      {
+        "categories": [
+          "Nut and Seed Products"
+        ],
+        "exclude": [
+          "animal",
+          "made_up",
+          "sweet"
+        ],
+        "exclude_words": [
+          "peanut",
+          "peanuts",
+          "wheat",
+          "roasted",
+          "salted",
+          "salt",
+          "oil",
+          "canned",
+          "flour",
+          "meal",
+          "milk",
+          "cream",
+          "glazed",
+          "formulated"
+        ]
+      }
+    ],
+    "keto": [
+      {
+        "groups": [
+          "whole"
+        ],
+        "max_net_carbs_g": 5,
+        "exclude_words": [
+          "milk",
+          "buttermilk",
+          "juice",
+          "drink",
+          "beverage",
+          "nectar",
+          "eggnog",
+          "shake",
+          "dressing"
+        ]
+      }
+    ],
+    "low_carb": [
+      {
+        "groups": [
+          "whole"
+        ],
+        "max_net_carbs_g": 10,
+        "exclude_words": [
+          "milk",
+          "buttermilk",
+          "juice",
+          "drink",
+          "beverage",
+          "nectar",
+          "eggnog",
+          "shake",
+          "dressing"
+        ]
+      }
+    ]
+  }
+}

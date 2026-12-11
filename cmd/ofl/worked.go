@@ -166,6 +166,6 @@ func nutrientReport(vocab []vocabEntry, foods []*catalogueFood, sugars sugarStat
 		n += withCategory[src.key]
 	}
 	fmt.Fprintf(b, "%d foods have a `category`: FoodData Central's food category (SR Legacy, Foundation Foods) or WWEIA category with its number (survey foods), scheme `fdc`, basis `inferred`.\n\n", n)
-	b.WriteString("No food has `allergens`, `diet_flags`, `ingredients_text`, `glycemic_index` or `glycemic_load`. FoodData Central's generic foods state none of them, and the catalogue has no other CC0 source that does; working them out from names would be guessing.\n")
+	b.WriteString(dietReport(foods))
 	return b.String()
 }

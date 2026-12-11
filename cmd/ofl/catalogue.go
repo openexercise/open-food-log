@@ -80,6 +80,7 @@ type catalogueFood struct {
 	DensityGPerML    float64            `json:"density_g_per_ml,omitempty"`
 	Portions         []portionDoc       `json:"portions,omitempty"`
 	Category         *categoryDoc       `json:"category,omitempty"`
+	DietFlags        []dietFlagDoc      `json:"diet_flags,omitempty"`
 	Identifiers      map[string]int     `json:"identifiers"`
 	Provenance       provenanceDoc      `json:"provenance"`
 }
@@ -261,9 +262,14 @@ func buildCatalogue(dir, root string) error {
 	// Added sugars go on before the aliases, as `ofl catalogue refresh` applies them, so a build
 	// and a refresh give the same records.
 	sugars := addSugars(sorted, foodCodes, fped)
+	diets, err := readDietRules(root)
+	if err != nil {
+		return err
+	}
 	var aliases aliasCounts
 	withAliases := 0
 	for _, id := range ids {
+		applyDietRules(byID[id], diets)
 		got := attachAliases(byID[id], curated, model)
 		aliases.add(got)
 		if got.total() > 0 {
