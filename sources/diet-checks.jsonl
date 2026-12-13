@@ -58,3 +58,172 @@
 {"id": "ofc:milk-canned-condensed-sweetened", "name": "Milk, canned, condensed, sweetened", "has": ["vegetarian", "pescatarian"], "lacks": ["vegan", "keto", "low_carb", "paleo"]}
 {"id": "ofc:salad-dressing-blue-or-roquefort-cheese-dressing-commercial-regular", "name": "Salad dressing, blue or roquefort cheese dressing, commercial, regular", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore", "keto"]}
 {"id": "ofc:margarine-like-vegetable-oil-spread-20-fat-without-salt", "name": "Margarine-like, vegetable oil spread, 20% fat, without salt", "has": ["keto", "low_carb"], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:walrus-meat-dried-alaska-native", "name": "Walrus, meat, dried (Alaska Native)", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:blackberries-wild-raw-alaska-native", "name": "Blackberries, wild, raw (Alaska Native)", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:oil-whale-bowhead-alaska-native", "name": "Oil, whale, bowhead (Alaska Native)", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:fish-salmon-king-with-skin-kippered-alaska-native", "name": "Fish, salmon, king, with skin, kippered, (Alaska Native)", "has": [], "lacks": ["vegan", "vegetarian", "carnivore", "paleo"]}
+{"id": "ofc:caribou-hind-quarter-meat-raw-alaska-native", "name": "Caribou, hind quarter meat, raw (Alaska Native)", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:sea-lion-steller-meat-alaska-native", "name": "Sea lion, Steller, meat (Alaska Native)", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:hazelnuts-beaked-northern-plains-indians", "name": "Hazelnuts, beaked (Northern Plains Indians)", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:agave-cooked-southwest", "name": "Agave, cooked (Southwest)", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:babyfood-fruit-applesauce-junior", "name": "Babyfood, fruit, applesauce, junior", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:babyfood-meat-lamb-junior", "name": "Babyfood, meat, lamb, junior", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:bread-raisin-enriched-toasted", "name": "Bread, raisin, enriched, toasted", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:crackers-water-biscuits", "name": "Crackers, water biscuits", "has": [], "lacks": ["paleo", "carnivore", "keto"]}
+{"id": "ofc:cookies-peanut-butter-prepared-from-recipe", "name": "Cookies, peanut butter, prepared from recipe", "has": [], "lacks": ["vegan", "paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:beef-variety-meats-and-by-products-liver-cooked-braised", "name": "Beef, variety meats and by-products, liver, cooked, braised", "has": ["carnivore", "paleo"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:beef-loin-tenderloin-roast-boneless-separable-lean-only-trimmed-to-0-fat-select-raw", "name": "Beef, loin, tenderloin roast, boneless, separable lean only, trimmed to 0\" fat, select, raw", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:beef-ground-80-lean-meat-20-fat-loaf-cooked-baked", "name": "Beef, ground, 80% lean meat / 20% fat, loaf, cooked, baked", "has": ["keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:alcoholic-beverage-distilled-whiskey-86-proof", "name": "Alcoholic beverage, distilled, whiskey, 86 proof", "has": [], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:oat-milk-unsweetened-plain-refrigerated", "name": "Oat milk, unsweetened, plain, refrigerated", "has": [], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:beverages-strawberry-flavor-beverage-mix-powder-prepared-with-whole-milk", "name": "Beverages, Strawberry-flavor beverage mix, powder, prepared with whole milk", "has": [], "lacks": ["vegan", "carnivore", "paleo"]}
+{"id": "ofc:beverages-tea-green-brewed-decaffeinated", "name": "Beverages, tea, green, brewed, decaffeinated", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:cranberries-raw", "name": "Cranberries, raw", "has": [], "lacks": ["carnivore", "keto"]}
+{"id": "ofc:blackberries-raw", "name": "Blackberries, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:cereals-oats-instant-fortified-plain-dry", "name": "Cereals, oats, instant, fortified, plain, dry", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:cereals-ready-to-eat-granola-homemade", "name": "Cereals ready-to-eat, granola, homemade", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:broccoli-raab-raw", "name": "Broccoli raab, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:lard", "name": "Lard", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo"]}
+{"id": "ofc:pie-peach", "name": "Pie, peach", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:chewing-gum", "name": "Chewing gum", "has": [], "lacks": ["carnivore", "paleo", "keto"]}
+{"id": "ofc:carrots-raw", "name": "Carrots, raw", "has": [], "lacks": ["carnivore", "keto"]}
+{"id": "ofc:pasta-dry-unenriched", "name": "Pasta, dry, unenriched", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:noodles-japanese-soba-cooked", "name": "Noodles, japanese, soba, cooked", "has": [], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:rice-white-long-grain-parboiled-unenriched-cooked", "name": "Rice, white, long-grain, parboiled, unenriched, cooked", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:bulgur-cooked", "name": "Bulgur, cooked", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:cornmeal-yellow-self-rising-bolted-with-wheat-flour-added-enriched", "name": "Cornmeal, yellow, self-rising, bolted, with wheat flour added, enriched", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:cheese-brie", "name": "Cheese, Brie", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:cheese-feta", "name": "Cheese, Feta", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:cheese-parmesan-dry-grated-reduced-fat", "name": "Cheese, Parmesan, dry grated, reduced fat", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:ham-salad-spread", "name": "Ham salad spread", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:cookie-chocolate-with-icing-or-coating", "name": "Cookie, chocolate, with icing or coating", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:cheese-cottage-creamed-large-or-small-curd", "name": "Cheese, cottage, creamed, large or small curd", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:crackers-milk", "name": "Crackers, milk", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:cream-half-and-half-fat-free", "name": "Cream, half and half, fat free", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:sour-cream-light", "name": "Sour cream, light", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:milk-buttermilk-dried", "name": "Milk, buttermilk, dried", "has": ["vegetarian", "pescatarian"], "lacks": ["vegan", "paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:egg-turkey-whole-fresh-raw", "name": "Egg, turkey, whole, fresh, raw", "has": ["vegetarian", "pescatarian", "carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan"]}
+{"id": "ofc:cheese-cotija-solid", "name": "Cheese, cotija, solid", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:cream-sour-cultured", "name": "Cream, sour, cultured", "has": ["vegetarian", "pescatarian"], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:fat-free-ice-cream-no-sugar-added-flavors-other-than-chocolate", "name": "Fat free ice cream, no sugar added, flavors other than chocolate", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:milk-low-sodium-fluid", "name": "Milk, low sodium, fluid", "has": ["vegetarian", "pescatarian"], "lacks": ["vegan", "paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:fast-foods-egg-scrambled", "name": "Fast foods, egg, scrambled", "has": [], "lacks": ["vegan"]}
+{"id": "ofc:fast-foods-cheeseburger-double-large-patty-with-condiments", "name": "Fast foods, cheeseburger; double, large patty; with condiments", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore", "keto"]}
+{"id": "ofc:fast-foods-potatoes-hash-browns-round-pieces-or-patty", "name": "Fast foods, potatoes, hash browns, round pieces or patty", "has": [], "lacks": ["paleo", "carnivore", "keto"]}
+{"id": "ofc:oil-palm", "name": "Oil, palm", "has": ["vegan", "vegetarian", "pescatarian", "keto", "low_carb"], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:butter-light-stick-with-salt", "name": "Butter, light, stick, with salt", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:margarine-like-margarine-butter-blend-soybean-oil-and-butter", "name": "Margarine-like, margarine-butter blend, soybean oil and butter", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:margarine-like-spread-with-yogurt-70-fat-stick-with-salt", "name": "Margarine-like spread with yogurt, 70% fat, stick, with salt", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:mayonnaise-reduced-calorie-or-diet-cholesterol-free", "name": "Mayonnaise, reduced-calorie or diet, cholesterol-free", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:salad-dressing-italian-dressing-reduced-calorie", "name": "Salad dressing, italian dressing, reduced calorie", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:shortening-multipurpose-soybean-hydrogenated-and-palm-hydrogenated", "name": "Shortening, multipurpose, soybean (hydrogenated) and palm (hydrogenated)", "has": [], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:vegetable-oil-butter-spread-reduced-calorie", "name": "Vegetable oil-butter spread, reduced calorie", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:fish-monkfish-cooked-dry-heat", "name": "Fish, monkfish, cooked, dry heat", "has": ["pescatarian", "carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian"]}
+{"id": "ofc:fish-salmon-atlantic-wild-cooked-dry-heat", "name": "Fish, salmon, Atlantic, wild, cooked, dry heat", "has": ["pescatarian", "carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian"]}
+{"id": "ofc:crustaceans-lobster-northern-raw", "name": "Crustaceans, lobster, northern, raw", "has": ["pescatarian", "carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian"]}
+{"id": "ofc:mollusks-mussel-blue-raw", "name": "Mollusks, mussel, blue, raw", "has": ["pescatarian", "carnivore", "paleo", "low_carb"], "lacks": ["vegan", "vegetarian"]}
+{"id": "ofc:mollusks-oyster-eastern-wild-cooked-dry-heat", "name": "Mollusks, oyster, eastern, wild, cooked, dry heat", "has": ["pescatarian", "carnivore", "paleo"], "lacks": ["vegan", "vegetarian"]}
+{"id": "ofc:fish-anchovy-european-canned-in-oil-drained-solids", "name": "Fish, anchovy, european, canned in oil, drained solids", "has": ["pescatarian"], "lacks": ["vegan", "vegetarian", "carnivore", "paleo"]}
+{"id": "ofc:fish-croaker-atlantic-cooked-breaded-and-fried", "name": "Fish, croaker, Atlantic, cooked, breaded and fried", "has": [], "lacks": ["vegan", "vegetarian", "carnivore", "paleo"]}
+{"id": "ofc:fish-eel-mixed-species-cooked-dry-heat", "name": "Fish, eel, mixed species, cooked, dry heat", "has": ["pescatarian", "carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian"]}
+{"id": "ofc:crustaceans-crab-alaska-king-cooked-moist-heat", "name": "Crustaceans, crab, alaska king, cooked, moist heat", "has": ["pescatarian", "carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian"]}
+{"id": "ofc:strawberries-raw", "name": "Strawberries, raw", "has": ["vegan", "vegetarian", "pescatarian", "paleo", "low_carb"], "lacks": ["carnivore", "keto"]}
+{"id": "ofc:cherimoya-raw", "name": "Cherimoya, raw", "has": ["vegan", "vegetarian", "pescatarian", "paleo"], "lacks": ["carnivore", "keto", "low_carb"]}
+{"id": "ofc:plums-canned-heavy-syrup-drained", "name": "Plums, canned, heavy syrup, drained", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:orange-juice-frozen-concentrate-unsweetened-diluted-with-3-volume-water", "name": "Orange juice, frozen concentrate, unsweetened, diluted with 3 volume water", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:strawberries-frozen-sweetened-sliced", "name": "Strawberries, frozen, sweetened, sliced", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:litchis-dried", "name": "Litchis, dried", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["carnivore", "keto", "low_carb"]}
+{"id": "ofc:plums-dried-prunes-stewed-with-added-sugar", "name": "Plums, dried (prunes), stewed, with added sugar", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:plum-black-with-skin-raw", "name": "Plum, black, with skin, raw", "has": ["vegan", "vegetarian", "pescatarian", "paleo"], "lacks": ["carnivore"]}
+{"id": "ofc:guanabana-nectar-canned", "name": "Guanabana nectar, canned", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:ice-cream-soft-serve-chocolate", "name": "Ice cream, soft serve, chocolate", "has": [], "lacks": ["vegan", "paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:game-meat-elk-ground-raw", "name": "Game meat, elk, ground, raw", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:game-meat-rabbit-domesticated-composite-of-cuts-raw", "name": "Game meat, rabbit, domesticated, composite of cuts, raw", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:veal-leg-top-round-separable-lean-and-fat-cooked-pan-fried-not-breaded", "name": "Veal, leg (top round), separable lean and fat, cooked, pan-fried, not breaded", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:veal-variety-meats-and-by-products-lungs-cooked-braised", "name": "Veal, variety meats and by-products, lungs, cooked, braised", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:lamb-new-zealand-imported-hind-shank-separable-lean-only-cooked-braised", "name": "Lamb, New Zealand, imported, hind-shank, separable lean only, cooked, braised", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:vegetarian-fillets", "name": "Vegetarian fillets", "has": [], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:tofu-raw-firm-prepared-with-calcium-sulfate", "name": "Tofu, raw, firm, prepared with calcium sulfate", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:beans-kidney-red-mature-seeds-cooked-boiled-without-salt", "name": "Beans, kidney, red, mature seeds, cooked, boiled, without salt", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:beans-pinto-mature-seeds-canned-solids-and-liquids", "name": "Beans, pinto, mature seeds, canned, solids and liquids", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:soymilk-chocolate-with-added-calcium-vitamins-a-and-d", "name": "Soymilk, chocolate, with added calcium, vitamins A and D", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:tempeh", "name": "Tempeh", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:soybeans-mature-seeds-dry-roasted", "name": "Soybeans, mature seeds, dry roasted", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:lupins-mature-seeds-cooked-boiled-with-salt", "name": "Lupins, mature seeds, cooked, boiled, with salt", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:mayonnaise-reduced-fat-with-olive-oil", "name": "Mayonnaise, reduced fat,  with olive oil", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:chili-con-carne-with-beans-canned-entree", "name": "Chili con carne with beans, canned entree", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:macaroni-and-cheese-frozen-entree", "name": "Macaroni and cheese, frozen entree", "has": [], "lacks": ["vegan", "paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:potato-salad-with-egg", "name": "Potato salad with egg", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:watermelon-raw", "name": "Watermelon, raw", "has": [], "lacks": ["carnivore", "keto"]}
+{"id": "ofc:eggnog", "name": "Eggnog", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:yeast-extract-spread", "name": "Yeast extract spread", "has": [], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:chives-raw", "name": "Chives, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:seeds-pumpkin-seeds-pepitas-raw", "name": "Seeds, pumpkin seeds (pepitas), raw", "has": ["vegan", "vegetarian", "pescatarian", "paleo"], "lacks": ["carnivore"]}
+{"id": "ofc:nuts-almonds-oil-roasted-lightly-salted", "name": "Nuts, almonds, oil roasted, lightly salted", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:seeds-sunflower-seed-butter-without-salt", "name": "Seeds, sunflower seed butter, without salt", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["carnivore"]}
+{"id": "ofc:nuts-coconut-cream-canned-sweetened", "name": "Nuts, coconut cream, canned, sweetened", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:nuts-coconut-meat-dried-desiccated-sweetened-shredded", "name": "Nuts, coconut meat, dried (desiccated), sweetened, shredded", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:seeds-sesame-butter-tahini-type-of-kernels-unspecified", "name": "Seeds, sesame butter, tahini, type of kernels unspecified", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["carnivore"]}
+{"id": "ofc:eggplant-pickled", "name": "Eggplant, pickled", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:onions-raw", "name": "Onions, raw", "has": [], "lacks": ["carnivore", "keto"]}
+{"id": "ofc:watercress-raw", "name": "Watercress, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:mustard-greens-raw", "name": "Mustard greens, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:peppers-sweet-red-raw", "name": "Peppers, sweet, red, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:asparagus-raw", "name": "Asparagus, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:kohlrabi-raw", "name": "Kohlrabi, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:pancakes-plain-reduced-fat", "name": "Pancakes, plain, reduced fat", "has": [], "lacks": ["paleo", "carnivore", "keto"]}
+{"id": "ofc:ravioli-meat-filled-with-tomato-sauce-or-meat-sauce-canned", "name": "Ravioli, meat-filled, with tomato sauce or meat sauce, canned", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:rice-noodles-cooked", "name": "Rice noodles, cooked", "has": [], "lacks": ["paleo", "carnivore", "keto"]}
+{"id": "ofc:pork-cured-ham-boneless-regular-approximately-11-fat-roasted", "name": "Pork, cured, ham, boneless, regular (approximately 11% fat), roasted", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "carnivore", "paleo"]}
+{"id": "ofc:pork-fresh-loin-sirloin-chops-boneless-separable-lean-only-cooked-broiled", "name": "Pork, fresh, loin, sirloin (chops), boneless, separable lean only, cooked, broiled", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:pork-loin-tenderloin-boneless-raw", "name": "Pork, loin, tenderloin, boneless, raw", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:pork-cured-bacon-unprepared", "name": "Pork, cured, bacon, unprepared", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "carnivore", "paleo"]}
+{"id": "ofc:pork-cured-ham-and-water-product-slice-boneless-separable-lean-only-heated-pan-broil", "name": "Pork, cured, ham and water product, slice, boneless, separable lean only, heated, pan-broil", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "carnivore", "paleo"]}
+{"id": "ofc:pork-fresh-shoulder-boston-butt-blade-steaks-separable-lean-only-cooked-braised", "name": "Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean only, cooked, braised", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:chicken-breast-tenders-breaded-uncooked", "name": "Chicken breast tenders, breaded, uncooked", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "carnivore", "paleo", "keto"]}
+{"id": "ofc:turkey-and-gravy-frozen", "name": "Turkey and gravy, frozen", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "carnivore", "paleo"]}
+{"id": "ofc:turkey-ground-fat-free-raw", "name": "Turkey, ground, fat free, raw", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:chicken-broilers-or-fryers-leg-meat-only-cooked-roasted", "name": "Chicken, broilers or fryers, leg, meat only, cooked, roasted", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:chicken-capons-giblets-raw", "name": "Chicken, capons, giblets, raw", "has": ["carnivore", "paleo"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:duck-domesticated-meat-and-skin-cooked-roasted", "name": "Duck, domesticated, meat and skin, cooked, roasted", "has": ["carnivore", "paleo", "keto", "low_carb"], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:turkey-light-or-dark-meat-smoked-cooked-skin-and-bone-removed", "name": "Turkey, light or dark meat, smoked, cooked, skin and bone removed", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "carnivore", "paleo"]}
+{"id": "ofc:dulce-de-leche", "name": "Dulce de leche", "has": [], "lacks": ["vegan", "paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:restaurant-chinese-sesame-chicken", "name": "Restaurant, Chinese, sesame chicken", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:restaurant-italian-spaghetti-with-pomodoro-sauce-no-meat", "name": "Restaurant, Italian, spaghetti with pomodoro sauce (no meat)", "has": [], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:blood-sausage", "name": "Blood sausage", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:frankfurter-low-sodium", "name": "Frankfurter, low sodium", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:salami-dry-or-hard-pork", "name": "Salami, dry or hard, pork", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:pate-liver-not-specified-canned", "name": "Pate, liver, not specified, canned", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:bacon-turkey-low-sodium", "name": "Bacon, turkey, low sodium", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:snacks-tortilla-chips-nacho-cheese", "name": "Snacks, tortilla chips, nacho cheese", "has": [], "lacks": ["vegan", "paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:popcorn-microwave-low-fat-and-sodium", "name": "Popcorn, microwave, low fat and sodium", "has": [], "lacks": ["paleo", "carnivore", "keto"]}
+{"id": "ofc:soup-chicken-noodle-low-sodium-canned-prepared-with-equal-volume-water", "name": "Soup, chicken noodle, low sodium, canned, prepared with equal volume water", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:soup-beef-broth-bouillon-consomme-prepared-with-equal-volume-water", "name": "Soup, beef broth, bouillon, consomme, prepared with equal volume water", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian"]}
+{"id": "ofc:sauce-barbecue", "name": "Sauce, barbecue", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:soup-egg-drop-chinese-restaurant", "name": "Soup, egg drop, Chinese restaurant", "has": [], "lacks": ["vegan", "paleo"]}
+{"id": "ofc:chicken-meatless-breaded-fried", "name": "Chicken, meatless, breaded, fried", "has": [], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:miso", "name": "Miso", "has": [], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:natto", "name": "Natto", "has": [], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:spices-onion-powder", "name": "Spices, onion powder", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["carnivore"]}
+{"id": "ofc:vinegar-red-wine", "name": "Vinegar, red wine", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["carnivore"]}
+{"id": "ofc:seasoning-mix-dry-taco-original", "name": "Seasoning mix, dry, taco, original", "has": [], "lacks": ["carnivore", "paleo"]}
+{"id": "ofc:spices-saffron", "name": "Spices, saffron", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["carnivore"]}
+{"id": "ofc:spinach-raw", "name": "Spinach, raw", "has": [], "lacks": ["carnivore"]}
+{"id": "ofc:honey", "name": "Honey", "has": [], "lacks": ["vegan", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:molasses", "name": "Molasses", "has": [], "lacks": ["carnivore", "paleo", "keto", "low_carb"]}
+{"id": "ofc:gelatin-desserts-dry-mix", "name": "Gelatin desserts, dry mix", "has": [], "lacks": ["vegan", "vegetarian", "pescatarian", "paleo", "carnivore"]}
+{"id": "ofc:fruit-butters-apple", "name": "Fruit butters, apple", "has": [], "lacks": ["carnivore", "keto", "low_carb"]}
+{"id": "ofc:ice-creams-chocolate", "name": "Ice creams, chocolate", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:egg-custards-dry-mix-prepared-with-2-milk", "name": "Egg custards, dry mix, prepared with 2% milk", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:spinach-souffle", "name": "Spinach souffle", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:lettuce-iceberg-includes-crisphead-types-raw", "name": "Lettuce, iceberg (includes crisphead types), raw", "has": ["vegan", "vegetarian", "pescatarian", "paleo", "keto", "low_carb"], "lacks": ["carnivore"]}
+{"id": "ofc:beans-snap-green-raw", "name": "Beans, snap, green, raw", "has": ["vegan", "vegetarian", "pescatarian", "low_carb"], "lacks": ["carnivore"]}
+{"id": "ofc:potatoes-french-fried-steak-cut-salt-not-added-in-processing-frozen-unprepared", "name": "Potatoes, french fried, steak cut, salt not added in processing, frozen, unprepared", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:potatoes-mashed-prepared-from-granules-without-milk-whole-milk-and-margarine", "name": "Potatoes, mashed, prepared from granules, without milk, whole milk and margarine", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}
+{"id": "ofc:peas-and-onions-canned-solids-and-liquids", "name": "Peas and onions, canned, solids and liquids", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:seaweed-agar-raw", "name": "Seaweed, agar, raw", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["carnivore"]}
+{"id": "ofc:waterchestnuts-chinese-matai-raw", "name": "Waterchestnuts, chinese, (matai), raw", "has": ["vegan", "vegetarian", "pescatarian", "paleo"], "lacks": ["carnivore", "keto", "low_carb"]}
+{"id": "ofc:soybeans-mature-seeds-sprouted-cooked-steamed-with-salt", "name": "Soybeans, mature seeds, sprouted, cooked, steamed, with salt", "has": ["vegan", "vegetarian", "pescatarian"], "lacks": ["paleo", "carnivore"]}
+{"id": "ofc:beet-greens-cooked-boiled-drained-without-salt", "name": "Beet greens, cooked, boiled, drained, without salt", "has": ["vegan", "vegetarian", "pescatarian", "paleo", "low_carb"], "lacks": ["carnivore"]}
+{"id": "ofc:bread-pita-whole-wheat", "name": "Bread, pita, whole wheat", "has": [], "lacks": ["paleo", "carnivore", "keto", "low_carb"]}
+{"id": "ofc:bread-cheese", "name": "Bread, cheese", "has": [], "lacks": ["vegan", "paleo", "carnivore"]}

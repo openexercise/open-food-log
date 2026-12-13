@@ -24,6 +24,10 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 - **69 liquids have no density** (`catalogue/REPORT.md`).
 - **Nutrients with no CC0 source in hand:** polyols, chromium and chloride, and no allergens or
   glycemic values (`catalogue/REPORT.md`, v0.6.0).
+- **88 plain foods carry no diet flags** though they're reference foods: records that are both a survey food and an SR
+  Legacy food of the same name ("Spinach, raw", "Carrots, raw", "Onions, raw", "Watermelon, raw", "Lard", "Honey") are
+  filed under the survey's numbered category, so `isReferenceFood` takes them for dishes and the rules skip them. These
+  are among the names people search most. Found by the diet checks of 2026-12-13.
 - **Diet flags** are worked out for reference foods only, cautiously (v0.16.0): survey foods and
   branded foods have none, and nobody has reviewed the tags beyond `sources/diet-checks.jsonl`. Added sugars are on survey foods only:
   SR Legacy and Foundation Foods records have none.
@@ -31,6 +35,13 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
   ([README.md](README.md)).
 
 ## Unreleased
+
+- **Added: 169 more diet checks** (`sources/diet-checks.jsonl`, 229 now), across every FoodData Central category: cured,
+  smoked, canned and breaded meats and fish, dairy, spreads that mix butter into a plant oil, sweetened and canned
+  fruit, roasted and salted nuts, legumes filed under vegetables, and the categories that are never tagged. Labelled by
+  Claude from `catalogue/README.md`'s reading of each diet, without looking at the tags first, and not yet reviewed by
+  a person. No food carried a diet its label forbids. Where a label expected a tag the catalogue doesn't give, the
+  expectation was left out and the cause is under Still to do.
 
 ## v0.16.0 — 2026-12-11
 
