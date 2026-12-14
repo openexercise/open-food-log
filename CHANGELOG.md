@@ -32,6 +32,10 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 
 ## Unreleased
 
+## v0.16.1 — 2026-12-13
+
+Diet flags for 47 plain foods the rules had skipped, and the diet checks grown from 60 foods to 233.
+
 - **Fixed: 47 plain foods had no diet flags.** "Spinach, raw", "Carrots, raw", "Onions, raw", "Watermelon, raw",
   "Asparagus, raw", "Lard" and 41 more are survey foods that share their name with an SR Legacy food. The build keeps
   the survey record under the survey's numbered category, so the rules took all 88 such records for dishes and skipped
@@ -46,7 +50,7 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
   fruit, roasted and salted nuts, legumes filed under vegetables, and the categories that are never tagged. Labelled by
   Claude from `catalogue/README.md`'s reading of each diet, without looking at the tags first, and not yet reviewed by
   a person. No food carried a diet its label forbids. Where a label expected a tag the catalogue doesn't give, the
-  expectation was left out and the cause is under Still to do.
+  expectation was left out; the fix above was found that way, and those expectations are back.
 
 ## v0.16.0 — 2026-12-11
 
