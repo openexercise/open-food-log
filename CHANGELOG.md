@@ -24,10 +24,6 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 - **69 liquids have no density** (`catalogue/REPORT.md`).
 - **Nutrients with no CC0 source in hand:** polyols, chromium and chloride, and no allergens or
   glycemic values (`catalogue/REPORT.md`, v0.6.0).
-- **88 plain foods carry no diet flags** though they're reference foods: records that are both a survey food and an SR
-  Legacy food of the same name ("Spinach, raw", "Carrots, raw", "Onions, raw", "Watermelon, raw", "Lard", "Honey") are
-  filed under the survey's numbered category, so `isReferenceFood` takes them for dishes and the rules skip them. These
-  are among the names people search most. Found by the diet checks of 2026-12-13.
 - **Diet flags** are worked out for reference foods only, cautiously (v0.16.0): survey foods and
   branded foods have none, and nobody has reviewed the tags beyond `sources/diet-checks.jsonl`. Added sugars are on survey foods only:
   SR Legacy and Foundation Foods records have none.
@@ -36,6 +32,15 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 
 ## Unreleased
 
+- **Fixed: 47 plain foods had no diet flags.** "Spinach, raw", "Carrots, raw", "Onions, raw", "Watermelon, raw",
+  "Asparagus, raw", "Lard" and 41 more are survey foods that share their name with an SR Legacy food. The build keeps
+  the survey record under the survey's numbered category, so the rules took all 88 such records for dishes and skipped
+  them. `sources/reference-categories.jsonl` now gives each the food category FoodData Central files its SR Legacy twin
+  under (read from FoodData Central by its ID), and the rules read that. 47 of the 88 gain flags (4,574 of 7,120
+  reference foods now, counting the 88); the other 41 sit in categories that are never tagged (breads, cookies, sweets)
+  or have names the rules leave alone. Every new flag was read one by one, and the diet checks that had to leave an
+  expectation out for these foods now hold it (233 checks). No other record changes. A test fails when a rebuild finds
+  a twin the file doesn't list.
 - **Added: 169 more diet checks** (`sources/diet-checks.jsonl`, 229 now), across every FoodData Central category: cured,
   smoked, canned and breaded meats and fish, dairy, spreads that mix butter into a plant oil, sweetened and canned
   fruit, roasted and salted nuts, legumes filed under vegetables, and the categories that are never tagged. Labelled by

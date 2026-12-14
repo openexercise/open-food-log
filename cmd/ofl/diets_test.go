@@ -6,6 +6,7 @@ import (
 	"os"
 	"path/filepath"
 	"slices"
+	"strconv"
 	"testing"
 )
 
@@ -170,5 +171,44 @@ func TestDietRuleReading(t *testing.T) {
 	rules.Diets["gluten_free"] = []dietRule{{Groups: []string{"plants"}}}
 	if err := rules.check(); err == nil {
 		t.Error("a rule for gluten_free was accepted")
+	}
+}
+
+// TestReferenceCategoriesCoverEveryTwin holds sources/reference-categories.jsonl to the catalogue:
+// every survey record that shares its name with a reference food is listed under that food's
+// FoodData Central ID, and nothing else is. A rebuild that finds a new twin fails here until
+// someone states its category; unlisted, it would only go untagged.
+func TestReferenceCategoriesCoverEveryTwin(t *testing.T) {
+	root := filepath.Join("..", "..")
+	rules, err := readDietRules(root)
+	if err != nil {
+		t.Fatal(err)
+	}
+	foods := readCatalogueFoods(t, root)
+	twins := 0
+	for id, food := range foods {
+		if food.Category == nil || food.Category.Code == "" || referenceTwin(food) == "" {
+			continue
+		}
+		twins++
+		listed, ok := rules.reference[id]
+		if !ok {
+			t.Errorf("%s (%s) shares its name with reference food %s and isn't in sources/reference-categories.jsonl", id, food.Name, referenceTwin(food))
+			continue
+		}
+		if strconv.Itoa(listed.FdcID) != referenceTwin(food) || listed.Name != food.Name {
+			t.Errorf("%s: listed as %q under %d, the record is %q with twin %s", id, listed.Name, listed.FdcID, food.Name, referenceTwin(food))
+		}
+		if rules.category(food) != listed.Category {
+			t.Errorf("%s: the rules read %q, the file says %q", id, rules.category(food), listed.Category)
+		}
+	}
+	for id := range rules.reference {
+		if food, ok := foods[id]; !ok || food.Category == nil || food.Category.Code == "" || referenceTwin(food) == "" {
+			t.Errorf("%s is listed and isn't a survey record with a reference twin", id)
+		}
+	}
+	if twins != len(rules.reference) {
+		t.Errorf("%d twins in the catalogue, %d listed", twins, len(rules.reference))
 	}
 }

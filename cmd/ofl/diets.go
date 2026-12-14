@@ -7,6 +7,7 @@ import (
 	"path/filepath"
 	"regexp"
 	"slices"
+	"strconv"
 	"strings"
 )
 
@@ -50,6 +51,19 @@ type dietRules struct {
 	Groups         map[string][]string   `json:"groups"`
 	Words          map[string][]string   `json:"words"`
 	Diets          map[string][]dietRule `json:"diets"`
+
+	// reference is sources/reference-categories.jsonl by record ID.
+	reference map[string]referenceCategory
+}
+
+// referenceCategory is the FoodData Central food category of a record that is filed under a
+// survey category because a survey food of the same name came first: the category its SR Legacy
+// or Foundation Foods twin (fdc_id) has, which is the one the diet rules read.
+type referenceCategory struct {
+	ID       string `json:"id"`
+	Name     string `json:"name"`
+	FdcID    int    `json:"fdc_id"`
+	Category string `json:"category"`
 }
 
 // readDietRules reads sources/diet-rules.json and refuses rules that name something they don't
@@ -65,7 +79,33 @@ func readDietRules(root string) (*dietRules, error) {
 	if err := dec.Decode(&r); err != nil {
 		return nil, fmt.Errorf("sources/diet-rules.json: %w", err)
 	}
-	return &r, r.check()
+	if err := r.check(); err != nil {
+		return nil, err
+	}
+	r.reference, err = readReferenceCategories(root)
+	return &r, err
+}
+
+// readReferenceCategories reads sources/reference-categories.jsonl.
+func readReferenceCategories(root string) (map[string]referenceCategory, error) {
+	raw, err := os.ReadFile(filepath.Join(root, "sources", "reference-categories.jsonl"))
+	if err != nil {
+		return nil, err
+	}
+	out := map[string]referenceCategory{}
+	for i, line := range strings.Split(strings.TrimSpace(string(raw)), "\n") {
+		var c referenceCategory
+		dec := json.NewDecoder(strings.NewReader(line))
+		dec.DisallowUnknownFields()
+		if err := dec.Decode(&c); err != nil {
+			return nil, fmt.Errorf("sources/reference-categories.jsonl line %d: %w", i+1, err)
+		}
+		if _, twice := out[c.ID]; twice || c.ID == "" || c.FdcID == 0 || c.Category == "" {
+			return nil, fmt.Errorf("sources/reference-categories.jsonl line %d: %s needs an id of its own, an fdc_id and a category", i+1, c.ID)
+		}
+		out[c.ID] = c
+	}
+	return out, nil
 }
 
 func (r *dietRules) check() error {
@@ -138,7 +178,7 @@ func (r *dietRules) holds(rule dietRule, food *catalogueFood, depth int) bool {
 	for _, g := range rule.Groups {
 		categories = append(categories, r.Groups[g]...)
 	}
-	if !slices.Contains(categories, food.Category.Name) {
+	if !slices.Contains(categories, r.category(food)) {
 		return false
 	}
 	name := strings.ToLower(food.Name)
@@ -175,16 +215,49 @@ func (r *dietRules) holds(rule dietRule, food *catalogueFood, depth int) bool {
 }
 
 // isReferenceFood says the record is one of FoodData Central's reference foods (SR Legacy,
-// Foundation Foods), filed under a food category by name alone. A survey food, filed under a
-// numbered WWEIA category, is a dish as someone ate it: what went into it isn't known, so it
-// takes no diet.
+// Foundation Foods): filed under a food category by name alone, or a survey food that a reference
+// food has the very same name as ("Spinach, raw"), which the build files under the survey's
+// numbered category. Any other survey food is a dish as someone ate it: what went into it isn't
+// known, so it takes no diet.
 func isReferenceFood(food *catalogueFood) bool {
-	return food.Category != nil && food.Category.Scheme == "fdc" && food.Category.Code == "" && food.Category.Name != ""
+	if food.Category == nil || food.Category.Scheme != "fdc" || food.Category.Name == "" {
+		return false
+	}
+	return food.Category.Code == "" || referenceTwin(food) != ""
+}
+
+// referenceTwin is the FoodData Central ID of the SR Legacy or Foundation Foods record a survey
+// record shares its name with, or "" when it has none.
+func referenceTwin(food *catalogueFood) string {
+	for _, s := range food.Provenance.Sources {
+		for _, src := range sources {
+			if src.key != "survey" && s.Name == src.label && s.ID != "" {
+				return s.ID
+			}
+		}
+	}
+	return ""
+}
+
+// category is the food category the rules read: the record's own when it's filed by name alone,
+// and for a survey record with a reference twin, the twin's (sources/reference-categories.jsonl).
+// A twin the file doesn't list, or lists under another ID, has none, so the record takes no diet.
+func (r *dietRules) category(food *catalogueFood) string {
+	if !isReferenceFood(food) {
+		return ""
+	}
+	if food.Category.Code == "" {
+		return food.Category.Name
+	}
+	if c, ok := r.reference[food.ID]; ok && strconv.Itoa(c.FdcID) == referenceTwin(food) {
+		return c.Category
+	}
+	return ""
 }
 
 // flags is the diets the rules give a food, in the schema's order, each inferred.
 func (r *dietRules) flags(food *catalogueFood) []dietFlagDoc {
-	if !isReferenceFood(food) {
+	if r.category(food) == "" {
 		return nil
 	}
 	var out []dietFlagDoc
