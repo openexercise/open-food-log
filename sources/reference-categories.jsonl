@@ -1,0 +1,88 @@
+{"id": "ofc:asparagus-raw", "name": "Asparagus, raw", "fdc_id": 168389, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:blackberries-raw", "name": "Blackberries, raw", "fdc_id": 173946, "category": "Fruits and Fruit Juices"}
+{"id": "ofc:blood-sausage", "name": "Blood sausage", "fdc_id": 171618, "category": "Sausages and Luncheon Meats"}
+{"id": "ofc:bread-cheese", "name": "Bread, cheese", "fdc_id": 167944, "category": "Baked Products"}
+{"id": "ofc:bread-cinnamon", "name": "Bread, cinnamon", "fdc_id": 171849, "category": "Baked Products"}
+{"id": "ofc:bread-french-or-vienna-whole-wheat", "name": "Bread, French or Vienna, whole wheat", "fdc_id": 174091, "category": "Baked Products"}
+{"id": "ofc:bread-oat-bran", "name": "Bread, oat bran", "fdc_id": 172676, "category": "Baked Products"}
+{"id": "ofc:bread-oat-bran-toasted", "name": "Bread, oat bran, toasted", "fdc_id": 172677, "category": "Baked Products"}
+{"id": "ofc:bread-oatmeal", "name": "Bread, oatmeal", "fdc_id": 172678, "category": "Baked Products"}
+{"id": "ofc:bread-oatmeal-toasted", "name": "Bread, oatmeal, toasted", "fdc_id": 172679, "category": "Baked Products"}
+{"id": "ofc:bread-pita-whole-wheat", "name": "Bread, pita, whole wheat", "fdc_id": 174916, "category": "Baked Products"}
+{"id": "ofc:bread-potato", "name": "Bread, potato", "fdc_id": 167943, "category": "Baked Products"}
+{"id": "ofc:bread-pumpernickel", "name": "Bread, pumpernickel", "fdc_id": 174918, "category": "Baked Products"}
+{"id": "ofc:bread-rye", "name": "Bread, rye", "fdc_id": 172684, "category": "Baked Products"}
+{"id": "ofc:bread-rye-toasted", "name": "Bread, rye, toasted", "fdc_id": 172685, "category": "Baked Products"}
+{"id": "ofc:broccoli-chinese-cooked", "name": "Broccoli, Chinese, cooked", "fdc_id": 169392, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:broccoli-chinese-raw", "name": "Broccoli, chinese, raw", "fdc_id": 169404, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:broccoli-raab-cooked", "name": "Broccoli raab, cooked", "fdc_id": 170382, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:broccoli-raab-raw", "name": "Broccoli raab, raw", "fdc_id": 170381, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:carrots-raw", "name": "Carrots, raw", "fdc_id": 170393, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:cheese-american-nonfat-or-fat-free", "name": "Cheese, American, nonfat or fat free", "fdc_id": 170863, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-brick", "name": "Cheese, Brick", "fdc_id": 172176, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-brie", "name": "Cheese, Brie", "fdc_id": 172177, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-camembert", "name": "Cheese, Camembert", "fdc_id": 172178, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-cheddar-nonfat-or-fat-free", "name": "Cheese, Cheddar, nonfat or fat free", "fdc_id": 171295, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-colby", "name": "Cheese, Colby", "fdc_id": 173416, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-cottage-creamed-large-or-small-curd", "name": "Cheese, cottage, creamed, large or small curd", "fdc_id": 172179, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-cottage-with-vegetables", "name": "Cheese, cottage, with vegetables", "fdc_id": 169078, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-feta", "name": "Cheese, Feta", "fdc_id": 173420, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-fontina", "name": "Cheese, Fontina", "fdc_id": 170843, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-gruyere", "name": "Cheese, Gruyere", "fdc_id": 171242, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-limburger", "name": "Cheese, Limburger", "fdc_id": 171243, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-mexican-blend", "name": "Cheese, Mexican blend", "fdc_id": 171288, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-mexican-blend-reduced-fat", "name": "Cheese, Mexican blend, reduced fat", "fdc_id": 172216, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-monterey", "name": "Cheese, Monterey", "fdc_id": 170844, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-muenster", "name": "Cheese, Muenster", "fdc_id": 171245, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-parmesan-dry-grated-reduced-fat", "name": "Cheese, Parmesan, dry grated, reduced fat", "fdc_id": 173452, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-parmesan-hard", "name": "Cheese, Parmesan, hard", "fdc_id": 170848, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-provolone", "name": "Cheese, Provolone", "fdc_id": 170850, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-provolone-reduced-fat", "name": "Cheese, provolone, reduced fat", "fdc_id": 172215, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-spread-american-or-cheddar-cheese-base-reduced-fat", "name": "Cheese spread, American or Cheddar cheese base, reduced fat", "fdc_id": 170896, "category": "Dairy and Egg Products"}
+{"id": "ofc:cheese-swiss-nonfat-or-fat-free", "name": "Cheese, Swiss, nonfat or fat free", "fdc_id": 170897, "category": "Dairy and Egg Products"}
+{"id": "ofc:chewing-gum", "name": "Chewing gum", "fdc_id": 168771, "category": "Sweets"}
+{"id": "ofc:chicken-meatless-breaded-fried", "name": "Chicken, meatless, breaded, fried", "fdc_id": 167719, "category": "Legumes and Legume Products"}
+{"id": "ofc:chives-raw", "name": "Chives, raw", "fdc_id": 169994, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:cookie-butter-or-sugar-with-chocolate-icing-or-filling", "name": "Cookie, butter or sugar, with chocolate icing or filling", "fdc_id": 174079, "category": "Baked Products"}
+{"id": "ofc:cookie-chocolate-with-icing-or-coating", "name": "Cookie, chocolate, with icing or coating", "fdc_id": 174080, "category": "Baked Products"}
+{"id": "ofc:cookie-vanilla-with-caramel-coconut-and-chocolate-coating", "name": "Cookie, vanilla with caramel, coconut, and chocolate coating", "fdc_id": 171835, "category": "Baked Products"}
+{"id": "ofc:cookie-with-peanut-butter-filling-chocolate-coated", "name": "Cookie, with peanut butter filling, chocolate-coated", "fdc_id": 171836, "category": "Baked Products"}
+{"id": "ofc:crackers-cheese-reduced-fat", "name": "Crackers, cheese, reduced fat", "fdc_id": 167941, "category": "Baked Products"}
+{"id": "ofc:crackers-cheese-whole-grain", "name": "Crackers, cheese, whole grain", "fdc_id": 174084, "category": "Baked Products"}
+{"id": "ofc:crackers-milk", "name": "Crackers, milk", "fdc_id": 174980, "category": "Baked Products"}
+{"id": "ofc:crackers-multigrain", "name": "Crackers, multigrain", "fdc_id": 171838, "category": "Baked Products"}
+{"id": "ofc:crackers-wheat-reduced-fat", "name": "Crackers, wheat, reduced fat", "fdc_id": 167934, "category": "Baked Products"}
+{"id": "ofc:cranberries-raw", "name": "Cranberries, raw", "fdc_id": 171722, "category": "Fruits and Fruit Juices"}
+{"id": "ofc:cream-half-and-half-fat-free", "name": "Cream, half and half, fat free", "fdc_id": 172212, "category": "Dairy and Egg Products"}
+{"id": "ofc:cream-puff-eclair-custard-or-cream-filled-iced", "name": "Cream puff, eclair, custard or cream filled, iced", "fdc_id": 167534, "category": "Baked Products"}
+{"id": "ofc:dandelion-greens-raw", "name": "Dandelion greens, raw", "fdc_id": 169226, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:dulce-de-leche", "name": "Dulce de leche", "fdc_id": 173461, "category": "Dairy and Egg Products"}
+{"id": "ofc:eggnog", "name": "Eggnog", "fdc_id": 171258, "category": "Dairy and Egg Products"}
+{"id": "ofc:eggplant-pickled", "name": "Eggplant, pickled", "fdc_id": 169892, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:ham-salad-spread", "name": "Ham salad spread", "fdc_id": 173866, "category": "Sausages and Luncheon Meats"}
+{"id": "ofc:honey", "name": "Honey", "fdc_id": 169640, "category": "Sweets"}
+{"id": "ofc:ice-cream-cookie-sandwich", "name": "Ice cream cookie sandwich", "fdc_id": 172227, "category": "Dairy and Egg Products"}
+{"id": "ofc:ice-cream-soft-serve-chocolate", "name": "Ice cream, soft serve, chocolate", "fdc_id": 173465, "category": "Dairy and Egg Products"}
+{"id": "ofc:kohlrabi-raw", "name": "Kohlrabi, raw", "fdc_id": 168424, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:lard", "name": "Lard", "fdc_id": 171401, "category": "Fats and Oils"}
+{"id": "ofc:mayonnaise-reduced-fat-with-olive-oil", "name": "Mayonnaise, reduced fat,  with olive oil", "fdc_id": 171443, "category": "Fats and Oils"}
+{"id": "ofc:miso", "name": "Miso", "fdc_id": 172442, "category": "Legumes and Legume Products"}
+{"id": "ofc:molasses", "name": "Molasses", "fdc_id": 168820, "category": "Sweets"}
+{"id": "ofc:mustard-greens-raw", "name": "Mustard greens, raw", "fdc_id": 169256, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:natto", "name": "Natto", "fdc_id": 172443, "category": "Legumes and Legume Products"}
+{"id": "ofc:onions-raw", "name": "Onions, raw", "fdc_id": 170000, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:pancakes-plain-reduced-fat", "name": "Pancakes, plain, reduced fat", "fdc_id": 174086, "category": "Baked Products"}
+{"id": "ofc:peppers-sweet-green-raw", "name": "Peppers, sweet, green, raw", "fdc_id": 170427, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:peppers-sweet-red-raw", "name": "Peppers, sweet, red, raw", "fdc_id": 170108, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:pie-peach", "name": "Pie, peach", "fdc_id": 175020, "category": "Baked Products"}
+{"id": "ofc:ravioli-meat-filled-with-tomato-sauce-or-meat-sauce-canned", "name": "Ravioli, meat-filled, with tomato sauce or meat sauce, canned", "fdc_id": 173329, "category": "Meals, Entrees, and Side Dishes"}
+{"id": "ofc:rice-noodles-cooked", "name": "Rice noodles, cooked", "fdc_id": 168914, "category": "Cereal Grains and Pasta"}
+{"id": "ofc:sour-cream-fat-free", "name": "Sour cream, fat free", "fdc_id": 173444, "category": "Dairy and Egg Products"}
+{"id": "ofc:sour-cream-light", "name": "Sour cream, light", "fdc_id": 173443, "category": "Dairy and Egg Products"}
+{"id": "ofc:soybean-curd-cheese", "name": "Soybean curd cheese", "fdc_id": 169083, "category": "Legumes and Legume Products"}
+{"id": "ofc:spinach-raw", "name": "Spinach, raw", "fdc_id": 168462, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:spinach-souffle", "name": "Spinach souffle", "fdc_id": 170494, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:strudel-apple", "name": "Strudel, apple", "fdc_id": 175032, "category": "Baked Products"}
+{"id": "ofc:watercress-raw", "name": "Watercress, raw", "fdc_id": 170068, "category": "Vegetables and Vegetable Products"}
+{"id": "ofc:watermelon-raw", "name": "Watermelon, raw", "fdc_id": 167765, "category": "Fruits and Fruit Juices"}
+{"id": "ofc:yeast-extract-spread", "name": "Yeast extract spread", "fdc_id": 167717, "category": "Vegetables and Vegetable Products"}

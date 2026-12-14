@@ -223,17 +223,17 @@ Every key is read by its FoodData Central number in the vocabulary's unit. Where
 
 12442 foods have a `category`: FoodData Central's food category (SR Legacy, Foundation Foods) or WWEIA category with its number (survey foods), scheme `fdc`, basis `inferred`.
 
-4527 of the 7032 reference foods (SR Legacy, Foundation Foods) have `diet_flags`, every one `inferred`: worked out from the food's category, name and carbohydrate by [`sources/diet-rules.json`](../sources/diet-rules.json), never stated by FoodData Central. Survey foods have none. A food without a flag is unknown, never unsuitable.
+4574 of the 7120 reference foods (SR Legacy, Foundation Foods) have `diet_flags`, every one `inferred`: worked out from the food's category, name and carbohydrate by [`sources/diet-rules.json`](../sources/diet-rules.json), never stated by FoodData Central. Survey foods have none. A food without a flag is unknown, never unsuitable.
 
 | Diet | Foods |
 | --- | --- |
-| `vegan` | 1812 |
-| `vegetarian` | 1902 |
-| `pescatarian` | 2186 |
-| `paleo` | 2744 |
-| `keto` | 3053 |
-| `carnivore` | 2063 |
-| `low_carb` | 3381 |
+| `vegan` | 1833 |
+| `vegetarian` | 1927 |
+| `pescatarian` | 2211 |
+| `paleo` | 2762 |
+| `keto` | 3083 |
+| `carnivore` | 2064 |
+| `low_carb` | 3424 |
 
 `gluten_free`, `dairy_free`, `halal`, `kosher`, `organic`, `low_fodmap` are never worked out: people rely on them for an allergy or a rule they keep, or no name or number can show them.
 
