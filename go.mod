@@ -3,11 +3,11 @@ module github.com/openexercise/open-food-log
 go 1.26.2
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.21.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.25.0
 	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
-	github.com/yuin/goldmark v1.8.7
-	google.golang.org/genai v1.82.0
+	github.com/yuin/goldmark v1.8.8
+	google.golang.org/genai v1.85.0
 )
 
 require (
